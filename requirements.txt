@@ -1,0 +1,8 @@
+# 依赖包列表
+mss==9.0.1
+opencv-python==4.9.0.80
+pynput==1.7.7
+numpy==1.26.4
+Pillow==10.3.0
+pygetwindow==0.0.9
+psutil==7.0.0

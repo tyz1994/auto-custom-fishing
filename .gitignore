@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Test data and results
+test_data/
+test_results/
+test_green_zone_results/
+
+# Debug images
+debug_*.png
+screen_test_*.png
+
+# Config (optional, uncomment if you want to ignore config)
+# config.ini
+
+# OS
+.DS_Store
+Thumbs.db
